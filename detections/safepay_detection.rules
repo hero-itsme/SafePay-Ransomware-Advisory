@@ -1,0 +1,24 @@
+# SafePay Behavioral Detection Guidance (ON2IT MDR Detect)
+
+## Identity / Remote Access
+- Alert: VPN logins from new devices, unusual geolocations, or hostnames matching default `WIN-` pattern.
+- Alert: failed logins to nonexistent accounts from a host that just authenticated as administrator.
+- Alert: RDP sessions from VPN address ranges to servers the user does not normally access.
+- Alert: unexpected Microsoft Teams calls from external tenants, especially after an email flood.
+
+## Endpoint / Defense Tampering
+- Alert: Microsoft Defender events 5001 (real-time protection disabled) and 5007 (config change).
+- Alert: `SystemSettingsAdminFlows.exe` modifying Defender settings.
+- Alert: `DllHost.exe` with CMSTPLUA COM object identifier launching scripts/system binaries.
+- Alert: `regsvr32.exe` loading a DLL with `/i:` arguments containing `-pass=`.
+
+## Data Staging / Pre-Encryption
+- Alert: WinRAR recursing remote user directories with volume switches (`-v5g`).
+- Alert: FileZilla or Rclone installed and removed within a short period on a server.
+- Critical: `bcdedit /set {default} recoveryenabled no` or `wmic shadowcopy delete` — encryption has begun; isolate host immediately.
+
+## Correlation Logic
+Each signal alone has a benign explanation. Defender tampering + share enumeration + bulk
+archiving from the same account within days is a pattern that justifies containment without
+waiting for encryption. SafePay's staging window (24–72 h typical, <24 h possible) is the
+defender's best opportunity window.
