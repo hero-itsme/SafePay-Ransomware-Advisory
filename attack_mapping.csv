@@ -1,0 +1,32 @@
+tactic,technique,technique_id,safepay_behavior
+Initial Access,Valid Accounts,T1078,Stolen VPN and RDP credentials
+Initial Access,External Remote Services,T1133,Logins through VPN gateways
+Initial Access,Exploit Public-Facing Application,T1190,"Edge-device CVE exploitation (CVE-2020-3259, CVE-2023-20269, CVE-2023-27532, CVE-2024-40711, CVE-2024-40766)"
+Initial Access,Phishing: Spearphishing Voice,T1566.004,Teams calls impersonating IT support
+Execution,Command and Scripting Interpreter: PowerShell,T1059.001,ShareFinder.ps1 execution
+Execution,Windows Command Shell,T1059.003,Batch file staging
+Execution,System Services: Service Execution,T1569.002,PsExec remote execution
+Persistence,Account Manipulation,T1098,Admin privileges on existing/new accounts
+Persistence,Create or Modify System Process: Windows Service,T1543.003,ScreenConnect service creation
+Privilege Escalation,Bypass User Account Control,T1548.002,CMSTPLUA COM interface abuse
+Privilege Escalation,Access Token Manipulation,T1134.001,Token impersonation
+Defense Evasion,System Binary Proxy Execution: Regsvr32,T1218.010,locker.dll launched via regsvr32.exe
+Defense Evasion,Impair Defenses,T1562.001,Defender disabled via Settings GUI
+Defense Evasion,Obfuscated Files or Information: Software Packing,T1027.002,UPX packing of soc.dll
+Defense Evasion,Indicator Removal: File Deletion,T1070.004,"Tool uninstallation, encryptor self-delete"
+Credential Access,OS Credential Dumping,T1003,Mimikatz / RemoteRegDump
+Credential Access,Brute Force,T1110,Password brute force
+Discovery,Network Share Discovery,T1135,ShareFinder.ps1 / SharpShares.exe
+Discovery,System Information Discovery,T1082,System/batch reconnaissance
+Lateral Movement,Remote Services: RDP,T1021.001,RDP sessions between hosts
+Lateral Movement,Remote Services: SMB/Windows Admin Shares,T1021.002,Binary push to shares
+Lateral Movement,Remote Services: WinRM,T1021.006,Remote command execution
+Collection,Archive Collected Data: Archive via Utility,T1560.001,WinRAR / 7-Zip archiving
+Command and Control,Application Layer Protocol: Web Protocols,T1071.001,QDoor C2 over 443
+Command and Control,Remote Access Software,T1219,ScreenConnect / AnyDesk / TeamViewer
+Exfiltration,Exfiltration Over Alternative Protocol,T1048,FileZilla FTP transfers
+Exfiltration,Exfiltration Over Web Service,T1567,OneDrive / Rclone / Backblaze b2.exe
+Impact,Service Stop,T1489,"Backup, database, security services stopped"
+Impact,Inhibit System Recovery,T1490,"Shadow copy deletion, bcdedit, NAS reset"
+Impact,Data Encrypted for Impact,T1486,"ChaCha20 encryption, .safepay extension"
+Impact,Account Access Removal,T1531,Admin password changes
