@@ -1,0 +1,17 @@
+indicator,description
+locker.dll,SafePay encryptor (run via regsvr32.exe)
+readme_safepay.txt,Ransom note
+.safepay,Encrypted file extension
+soc.dll,"QDoor backdoor (UPX packed, regsvr32 execution)"
+sharefinder.ps1,PowerShell share enumeration
+SharpShares.exe,Network share enumeration tool
+netscan.exe,Network scanning tool
+dcsync.exe,AD credential extraction
+b2.exe,Backblaze B2 exfiltration tool
+nxc.exe,NetExec network assessment tool
+Socks.exe / Socks_werfault.exe,SOCKS proxy tunneling / masquerading
+1 - Copy.bat / <single digit>.bat,Batch staging scripts
+AnyDesk.exe / TeamViewer / ScreenConnect,RMM tools abused for persistence/transfer
+"WIN-SBOE3CPNAL, WIN-3IUUOFVTQAR, WIN-DK18BI83M0S, WIN-I1HRRJHCEIV",Attacker workstation hostnames
+ColinSolomon@protonmail.com / DepaolaKristabelle@protonmail.com,Threat actor emails in ransom note
+hxxp://nj5qix45sxnl4h4og6hcgwengg2oqloj3c2rhc6dpwiofx3jbivcs6qd[.]onion,SafePay leak site

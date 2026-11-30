@@ -1,0 +1,10 @@
+ip_address,description
+104.26.2[.]223,SafePay victim intrusion
+140.82.114[.]4,SafePay victim intrusion
+185.199.108[.]133,SafePay victim intrusion
+77.37.49[.]40,SafePay victim intrusion
+173.194.194[.]94,Hosting victim data
+167.235.225[.]149,Client login panels
+5.255.11[.]134,Used in exfiltration
+88.119.167[.]239,soc.dll command and control
+37.10.71[.]188,Used in exfiltration

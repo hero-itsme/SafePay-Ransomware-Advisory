@@ -1,0 +1,329 @@
+{
+  "type": "bundle",
+  "id": "bundle--on2it-safepay-2026-11-30",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--on2it-safepay-001",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay",
+      "description": "Closed non-RaaS double-extortion ransomware group using a LockBit 3.0-derived encryptor; 600+ victims since Aug 2024 (CISA AA26-293A).",
+      "threat_actor_types": [
+        "crime"
+      ],
+      "goals": [
+        "financial gain"
+      ],
+      "labels": [
+        "ransomware",
+        "double-extortion"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3a4ada9-f318-5e51-813a-2d979b3e3ff5",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 104.26.2.223",
+      "description": "SafePay victim intrusion",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '104.26.2.223']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4361d761-b3d4-5cc0-958a-be636169e459",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 140.82.114.4",
+      "description": "SafePay victim intrusion",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '140.82.114.4']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f17159ec-20d4-5c81-b084-2777d4287c0b",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 185.199.108.133",
+      "description": "SafePay victim intrusion",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '185.199.108.133']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5457099e-ace8-56b1-90f0-a6af539cdc72",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 77.37.49.40",
+      "description": "SafePay victim intrusion",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '77.37.49.40']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--135e5215-92a9-506e-9f5a-eac4dce7668b",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 173.194.194.94",
+      "description": "Hosting victim data",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '173.194.194.94']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fe9d451-49a7-52c4-aa07-a3caabffc274",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 167.235.225.149",
+      "description": "Client login panels",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '167.235.225.149']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--980b1ef4-2545-508c-85ea-629d448146dc",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 5.255.11.134",
+      "description": "Used in exfiltration",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '5.255.11.134']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b67e0c56-b210-5105-aad1-4bce274d8d75",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 88.119.167.239",
+      "description": "soc.dll command and control",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '88.119.167.239']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54289f31-4c56-501e-8564-6a11d0cfc095",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay IP 37.10.71.188",
+      "description": "Used in exfiltration",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '37.10.71.188']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30b71b36-935b-5701-a9bd-67376dddd502",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash 07353237350c35d6",
+      "description": "1.exe (ransomware binary)",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = '07353237350c35d6dc2c8f143b649cd07c71f62b']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46c734be-5fb9-5e90-b631-b324081ceedf",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash b498a2683640c983",
+      "description": "Locker.dll PE32 executable",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = 'b498a2683640c983bb069fa2ea9e67cef4a3797d']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b53112f-b95d-5b67-82a8-e0a2466783e5",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash BBFED53E3BB1F306",
+      "description": "locker.dll",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = 'BBFED53E3BB1F306F4DA97D995CF4AE5B73AD081']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f054674-ca7d-5a44-b7d5-bc167c8028ee",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash d711a5af5aed48a3",
+      "description": "nxc",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-1' = 'd711a5af5aed48a3b36b98f4fcf52809aebef7a2']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb034583-2d85-5402-9850-c2bd592abcec",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash 921df888aaabcd82",
+      "description": "soc.dll (QDoor backdoor)",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '921df888aaabcd828a3723f4c9f5fe8b8379c6b7067d16b2ea10152300417eae']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f91507a4-f74b-5834-85af-a1dafc0aaf74",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash 6c1d36df94ebe367",
+      "description": "RunPE bundled DLL",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '6c1d36df94ebe367823e73ba33cfb4f40756a5e8ee1e30e8f0ae55d47e220a6a']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c33ab236-5ebf-5ddf-9195-2f1bad471aa6",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash e79608cf1d6b5132",
+      "description": "Injected PE",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'e79608cf1d6b51324c14bef8883054c1238ed5f080222cc464810e6e14adc346']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5a0eb2f-85fb-5ab2-9f53-3884cdd49d2d",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash 327b8b61eb446cc4",
+      "description": "locker.dll PE32 executable",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = '327b8b61eb446cc4f710771e44484f62b804ae3d262b57a56575053e2df67917']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21957388-9a43-5e8b-850f-463aa4bc6b65",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash a0dc80a37eb7e271",
+      "description": "locker.dll",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'a0dc80a37eb7e2716c02a94adc8df9baedec192a77bde31669faed228d9ff526']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd7a541e-0991-5422-b0d7-99c1b1c7f314",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "name": "SafePay hash BBDD3620A67AEDEC",
+      "description": "SharpShares.exe",
+      "pattern_type": "stix",
+      "pattern": "[file:hashes.'SHA-256' = 'BBDD3620A67AEDEC4B9A68B2C9CC880B6631215E129816AEA19902A6F4BC6F41']",
+      "valid_from": "2024-09-01T00:00:00.000Z",
+      "labels": [
+        "malicious-activity",
+        "safepay-ransomware"
+      ]
+    }
+  ]
+}
