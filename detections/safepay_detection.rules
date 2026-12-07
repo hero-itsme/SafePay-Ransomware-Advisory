@@ -1,4 +1,4 @@
-# SafePay Behavioral Detection Guidance (ON2IT MDR Detect)
+# SafePay Behavioral Detection Guidance 
 
 ## Identity / Remote Access
 - Alert: VPN logins from new devices, unusual geolocations, or hostnames matching default `WIN-` pattern.
