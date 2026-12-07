@@ -1,4 +1,4 @@
-# SafePay Mitigation Checklist (ON2IT — CISA AA26-293A / CPG aligned)
+# SafePay Mitigation Checklist 
 
 ## Priority 1 — Identity & Access (blocks SafePay's primary access path)
 - [ ] Phishing-resistant MFA on ALL VPN, RDP gateways, and remote-management logins, including service and vendor accounts [CPG 3.F]
