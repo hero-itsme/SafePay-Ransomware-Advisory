@@ -2,7 +2,7 @@
 
 **Advisory ID:** CTI-2026-1129-SA001
 **TLP:** CLEAR
-**Date:** 2026-11-30
+**Date:** 2026-12-7
 **Threat:** SafePay Ransomware (non-RaaS, LockBit-derived, double extortion)
 **Relevance:** customer profile (SMB/mid-market, manufacturing, MSP/supply-chain exposure, EU + US footprint)
 
